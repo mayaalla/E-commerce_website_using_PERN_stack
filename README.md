@@ -20,7 +20,7 @@ A full-stack e-commerce platform for a women’s clothing shop, with a customer 
 
 | Application | Technology | Responsibility |
 |---|---|---|
-| Customer storefront | Next.js, React, TypeScript, shadcn/ui | Product discovery, cart, and checkout |
+| Customer storefront | Next.js, TypeScript, shadcn/ui | Product discovery, cart, and checkout |
 | Admin dashboard | React, TypeScript, Vite, TanStack Query | Shop, inventory, and order management |
 | REST API | Node.js, Express, TypeScript, Drizzle | API endpoints, authorization, business rules, and database access |
 
